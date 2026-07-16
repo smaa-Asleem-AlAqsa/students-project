@@ -47,4 +47,5 @@
 ---
 
 ## 🔗 مستودع المشروع (GitHub Repository)
-* **رابط المستودع:** [سيتم إرفاقه هنا فور إنشاء ورفع المشروع بالكامل].
+* **رابط المستودع:** [https://github.com/smaa-Asleem-AlAqsa/Student_Management_System/tree/main].
+* **رابط المعاينة المباشر (Live Demo):** [studentmanagement-system.rf.gd](http://studentmanagement-system.rf.gd/)
