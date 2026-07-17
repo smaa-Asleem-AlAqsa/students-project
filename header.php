@@ -53,7 +53,7 @@
 <!-- القائمة العلوية بعد تعديل محاذاة العناصر لتناسب اتجاه الـ RTL العربي -->
 <div class="collapse navbar-collapse" id="navbar">
     <!-- تم استخدام ms-auto بدلاً من me-auto لتدفع الروابط إلى اليسار تلقائياً في التصميم العربي -->
-    <ul class="navbar-nav ms-auto gap-2">
+    <ul class="navbar-nav ms-auto gap-3 pe-lg-5">
         <li class="nav-item">
             <a class="nav-link active text-white" href="index.php">
                 <i class="bi bi-house-door-fill"></i> الرئيسية

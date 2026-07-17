@@ -47,6 +47,7 @@ a {
     color: white !important;
     font-size: 24px;
     font-weight: bold;
+    margin-left: 25px; /* مسافة أمان مريحة من اليسار لتمنع الروابط من الالتصاق بها */
 }
 
 .navbar-brand img { 
@@ -67,7 +68,6 @@ a {
 
 .navbar-nav {
     display: flex !important;
-    flex-direction: row !important;
     align-items: center;
     gap: 18px;
 }
